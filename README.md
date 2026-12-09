@@ -1,142 +1,104 @@
 <div align="center">
 
-# 👨‍💻 Nobuhiko Taira
+# 平 伸彦 / Nobuhiko Taira
 
-### Full Stack Developer
+### Web エンジニア
 
-[![X Follow](https://img.shields.io/twitter/follow/tairanobuhiko?style=for-the-badge&logo=x&logoColor=white&color=000000&label=Follow)](https://twitter.com/tairanobuhiko)
-[![Profile Views](https://komarev.com/ghpvc/?username=tairanobuhiko&style=for-the-badge&color=blueviolet)](https://github.com/antonkomarev/github-profile-views-counter)
-[![Zenn](https://img.shields.io/badge/Zenn-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white)](https://zenn.dev/no215)
+Rails と TypeScript で、身近な人の「困った」を解決する Web アプリを作っています。
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-tairanobuhiko.com-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tairanobuhiko.com/)
+[![Zenn](https://img.shields.io/badge/Zenn-no215-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white)](https://zenn.dev/no215)
+[![X](https://img.shields.io/badge/X-@tairanobuhiko-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tairanobuhiko)
+
+[![Profile Views](https://komarev.com/ghpvc/?username=tairanobuhiko&style=flat-square&color=58A6FF&label=Profile+Views)](https://github.com/antonkomarev/github-profile-views-counter)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
 ```typescript
 const nobuhikoTaira = {
-    location: "🗾 Japan",
-    role: "Full Stack Developer",
-    focus: ["Web Development", "Cloud Architecture", "Clean Code"],
-    currentlyLearning: ["System Design", "DevOps", "Advanced TypeScript"],
-    funFact: "I debug with console.log and I'm not ashamed! 🐛"
+  location: "Japan",
+  role: "Web Engineer",
+  stack: ["Ruby on Rails", "TypeScript", "Hono", "Cloudflare Workers"],
+  focus: ["使う人が迷わない画面", "テストを先に書く開発", "AI エージェントとの開発"],
+  writing: "https://zenn.dev/no215",
 };
 ```
 
----
+## Projects
 
-## 💻 Tech Arsenal
+### ミニバス チーム管理システム
 
-### 🎯 Primary Stack
+ミニバスケットボールチームで実際に使っている Web システムです。練習の当番表、欠席連絡、試合の出欠集計、お知らせのプッシュ通知、LINE ログインを備えています。Cloudflare の無料枠だけで動かしています。
 
-<div align="center">
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![Rails](https://img.shields.io/badge/Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+[リポジトリを見る](https://github.com/tairanobuhiko/minibasket-team-manager)
 
-</div>
+### しりとり画像ジェネレーター
 
-### 🛠️ Technologies & Tools
+しりとりをローマ字タイピングで入力すると、その単語をもとに画像を生成するアプリです。画像ができる楽しさで、タイピング練習を続けやすくしました。
 
-<details open>
-<summary><b>Backend & Frameworks</b></summary>
-<br>
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![Rails](https://img.shields.io/badge/Rails_8-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-<img alt="Backend Skills" src="https://skillicons.dev/icons?theme=light&perline=8&i=ruby,rails,java,cs,dotnet,python" />
+[アプリを開く](https://word-chain-image-generator.onrender.com/) ・ [リポジトリを見る](https://github.com/tairanobuhiko/word_chain_image_generator)
 
-</details>
+### ポートフォリオサイト
 
-<details open>
-<summary><b>Frontend & Styling</b></summary>
-<br>
+制作物と経歴をまとめたサイトです。ビルドの仕組みを使わず、HTML と CSS と JavaScript だけで作っています。
 
-<img alt="Frontend Skills" src="https://skillicons.dev/icons?theme=light&perline=8&i=js,ts,react,next,jquery,html,css,tailwind" />
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-</details>
+[サイトを開く](https://tairanobuhiko.com/) ・ [リポジトリを見る](https://github.com/tairanobuhiko/portfolio-site)
 
-<details open>
-<summary><b>Database & Cloud</b></summary>
-<br>
+## Tech Stack
 
-<img alt="Infrastructure Skills" src="https://skillicons.dev/icons?theme=light&perline=8&i=mysql,docker,linux,azure,vercel,supabase" />
+**よく使う技術**
 
-</details>
+<img alt="よく使う技術" src="https://skillicons.dev/icons?i=ts,react,nextjs,ruby,rails,tailwind,cloudflare,workers&perline=8" />
 
-<details open>
-<summary><b>Development Tools</b></summary>
-<br>
+**使ったことがある技術**
 
-<img alt="Tools" src="https://skillicons.dev/icons?theme=light&perline=8&i=git,github,vscode,discord,notion,figma,apple,windows" />
+<img alt="使ったことがある技術" src="https://skillicons.dev/icons?i=angular,cs,dotnet,python,mysql,postgres,docker,vercel&perline=8" />
 
-</details>
+**開発ツール**
 
----
+<img alt="開発ツール" src="https://skillicons.dev/icons?i=git,github,githubactions,vitest,vscode&perline=8" />
 
-## 📊 GitHub Analytics
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
-<div align="center">
+## Recent Articles on Zenn
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tairanobuhiko&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=tairanobuhiko&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+- [Claude Code の起動時に依存パッケージの脆弱性を調べるハーネスを、既製品と比べたうえで自作した話](https://zenn.dev/no215/articles/claude-code-security-guardrail)
+- [ターミナルで日本語の長文が「…」や「→」で切れるのを直す（rich の表と delta の git diff）](https://zenn.dev/no215/articles/terminal-long-text-truncated-rich-delta)
+- [1ターンだけ Sonnet に任せるスキルを作ったら、Opus のままより高くついていた話](https://zenn.dev/no215/articles/claude-code-one-turn-model-skill)
+- [サブスク利用でも API 換算コストを把握したい](https://zenn.dev/no215/articles/claude-code-api-cost-log)
+- [iTerm2のタブ色をgitブランチごとに自動で変える](https://zenn.dev/no215/articles/iterm2-tab-color-by-git-branch)
 
-</div>
+[![Zenn Articles](https://badgen.org/img/zenn/no215/articles?style=flat)](https://zenn.dev/no215)
+[![Zenn Likes](https://badgen.org/img/zenn/no215/likes?style=flat)](https://zenn.dev/no215)
 
-### 📈 Activity Breakdown
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tairanobuhiko&theme=github_dark" width="98%" />
+<img alt="GitHub のプロフィール概要" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tairanobuhiko&theme=github_dark" width="100%" />
 
-</div>
+<img alt="GitHub の連続コントリビューション" src="https://github-readme-streak-stats.herokuapp.com/?user=tairanobuhiko&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="100%" />
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tairanobuhiko&theme=tokyonight&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tairanobuhiko&theme=github_dark&utcOffset=9" />
-
-</div>
-
-### 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=tairanobuhiko&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15" width="98%" />
-
-</div>
-
----
-
-## 💼 Professional Activity
-
-<details open>
-<summary><b>🏢 Work Account Activity</b></summary>
-<br>
-
-<div align="center">
-
-![Work Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kms-no215&theme=chartreuse_dark)
-
-</div>
-
-</details>
-
----
-
-## 📝 Latest from Zenn
-
-<div align="center">
-
-[![Zenn Likes](https://badgen.org/img/zenn/no215/likes?style=for-the-badge)](https://zenn.dev/no215)
-[![Zenn Articles](https://badgen.org/img/zenn/no215/articles?style=for-the-badge)](https://zenn.dev/no215)
-[![Zenn Scraps](https://badgen.org/img/zenn/no215/scraps?style=for-the-badge)](https://zenn.dev/no215?tab=scraps)
+<img alt="コミットの多い時間帯" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tairanobuhiko&theme=github_dark&utcOffset=9" width="100%" />
 
 </div>
 
@@ -144,15 +106,7 @@ const nobuhikoTaira = {
 
 <div align="center">
 
-### 💬 Let's Connect!
-
-**Feel free to reach out for collaborations or just a friendly chat about tech!**
-
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/tairanobuhiko)
-[![Zenn](https://img.shields.io/badge/Zenn-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white)](https://zenn.dev/no215)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tairanobuhiko)
-
----
+お仕事のご相談や技術の雑談は、X の DM からお気軽にどうぞ。
 
 ![Wave](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
 
