@@ -1,0 +1,39 @@
+name: Zenn の記事一覧を更新
+
+on:
+  schedule:
+    # 毎日 日本時間 9:17（UTC 0:17）。毎時 0 分は混んで遅れやすいので避ける
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zenn-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: テストを実行する
+        run: python3 -m unittest discover -s tests -v
+
+      - name: README の記事一覧を書き換える
+        run: python3 scripts/update_zenn.py
+
+      - name: 変更があればコミットしてプッシュする
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "変更なし"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Zenn の記事一覧を更新"
+          git push

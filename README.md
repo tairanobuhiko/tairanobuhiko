@@ -81,11 +81,13 @@ const nobuhikoTaira = {
 
 ## Recent Articles on Zenn
 
-- [Claude Code の起動時に依存パッケージの脆弱性を調べるハーネスを、既製品と比べたうえで自作した話](https://zenn.dev/no215/articles/claude-code-security-guardrail)
+<!-- ZENN:START -->
 - [ターミナルで日本語の長文が「…」や「→」で切れるのを直す（rich の表と delta の git diff）](https://zenn.dev/no215/articles/terminal-long-text-truncated-rich-delta)
+- [Claude Code の起動時に依存パッケージの脆弱性を調べるハーネスを、既製品と比べたうえで自作した話](https://zenn.dev/no215/articles/claude-code-security-guardrail)
 - [1ターンだけ Sonnet に任せるスキルを作ったら、Opus のままより高くついていた話](https://zenn.dev/no215/articles/claude-code-one-turn-model-skill)
-- [サブスク利用でも API 換算コストを把握したい](https://zenn.dev/no215/articles/claude-code-api-cost-log)
-- [iTerm2のタブ色をgitブランチごとに自動で変える](https://zenn.dev/no215/articles/iterm2-tab-color-by-git-branch)
+- [楽天モバイル「あんしんコントロール」の見守り通知を、GAS を使って LINE 通知化](https://zenn.dev/no215/articles/anshin-control-line-notify)
+- [アプリのインストールが制限された 業務PC（Windows） で、Markdown の表をターミナルで見やすくする](https://zenn.dev/no215/articles/terminal-markdown-table-uv-rich)
+<!-- ZENN:END -->
 
 [![Zenn Articles](https://badgen.org/img/zenn/no215/articles?style=flat)](https://zenn.dev/no215)
 [![Zenn Likes](https://badgen.org/img/zenn/no215/likes?style=flat)](https://zenn.dev/no215)
