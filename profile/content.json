@@ -1,0 +1,59 @@
+{
+  "_使い方": "README の画像の中身。直して main に push すると、Actions が画像と README の生成部分を作り直す。画像に描く字は英語だけ（日本語は字の形がないので止まる）。日本語を書いてよいのは hero_alt、projects の alt と app_label だけ",
+  "login": "tairanobuhiko",
+  "kicker": "HELLO, I'M",
+  "name": ["NOBUHIKO", "TAIRA"],
+  "role": "Web Engineer",
+  "tagline": "I build web apps with Rails and TypeScript that solve everyday problems for the people around me.",
+  "stack": ["Rails", "TypeScript", "Hono", "Cloudflare Workers"],
+  "location": "Based in Japan",
+  "hero_alt": "平 伸彦 / Nobuhiko Taira — Web エンジニア。Rails と TypeScript で、身近な人の「困った」を解決する Web アプリを作っています。",
+  "links": {
+    "portfolio": "https://tairanobuhiko.com/",
+    "zenn": "https://zenn.dev/no215",
+    "x": "https://x.com/tairanobuhiko"
+  },
+  "exclude_languages": ["Visual Basic 6.0"],
+  "projects": [
+    {
+      "name": "minibasket-team-manager",
+      "url": "https://github.com/tairanobuhiko/minibasket-team-manager",
+      "category": "Web system",
+      "status": "In use",
+      "description": "Team manager used by a youth basketball club: duty rosters, absence notices, attendance and push notifications",
+      "tech": ["TypeScript", "Hono", "Cloudflare Workers", "Cloudflare D1", "Vitest"],
+      "alt": "ミニバス チーム管理システム。ミニバスケットボールチームで実際に使っている Web システムです。練習の当番表、欠席連絡、試合の出欠集計、お知らせのプッシュ通知、LINE ログインを備えています。Cloudflare の無料枠だけで動かしています。"
+    },
+    {
+      "name": "word_chain_image_generator",
+      "url": "https://github.com/tairanobuhiko/word_chain_image_generator",
+      "category": "Web app",
+      "status": "Live",
+      "description": "Type shiritori words in romaji and get an image for each one",
+      "tech": ["Ruby", "Rails 8", "Tailwind CSS", "PostgreSQL"],
+      "alt": "しりとり画像ジェネレーター。しりとりをローマ字タイピングで入力すると、その単語をもとに画像を生成するアプリです。画像ができる楽しさで、タイピング練習を続けやすくしました。",
+      "app_url": "https://word-chain-image-generator.onrender.com/",
+      "app_label": "アプリを開く"
+    },
+    {
+      "name": "portfolio-site",
+      "url": "https://github.com/tairanobuhiko/portfolio-site",
+      "category": "Website",
+      "status": "Live",
+      "description": "Works and career, built with plain HTML, CSS and JavaScript",
+      "tech": ["HTML", "CSS", "JavaScript"],
+      "alt": "ポートフォリオサイト。制作物と経歴をまとめたサイトです。ビルドの仕組みを使わず、HTML と CSS と JavaScript だけで作っています。",
+      "app_url": "https://tairanobuhiko.com/",
+      "app_label": "サイトを開く"
+    }
+  ],
+  "skills": [
+    ["Daily", ["TypeScript", "React", "Next.js", "Ruby", "Rails", "Tailwind CSS", "Cloudflare Workers"]],
+    ["Used", ["Angular", "C#", ".NET", "Python", "MySQL", "PostgreSQL", "Docker", "Vercel"]],
+    ["Tools", ["Git", "GitHub", "GitHub Actions", "Vitest", "VS Code", "Claude Code"]]
+  ],
+  "footer": {
+    "lines": ["Let's build", "something."],
+    "url": "tairanobuhiko.com"
+  }
+}
