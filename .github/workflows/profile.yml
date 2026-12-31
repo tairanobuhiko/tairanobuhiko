@@ -1,16 +1,25 @@
-name: Zenn の記事一覧を更新
+name: プロフィールを更新
 
+# Zenn の記事一覧と、プロフィールの画像（assets/）を毎日作り直す。
+# 変化があったときだけコミットする。途中で止まれば何も変えない（前日の画像が残る）
 on:
   schedule:
     # 毎日 日本時間 9:17（UTC 0:17）。毎時 0 分は混んで遅れやすいので避ける
     - cron: "17 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "profile/**"
+      - "scripts/**"
+      - ".github/workflows/profile.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: zenn-update
+  group: profile-update
   cancel-in-progress: false
 
 jobs:
@@ -26,14 +35,20 @@ jobs:
       - name: README の記事一覧を書き換える
         run: python3 scripts/update_zenn.py
 
+      - name: プロフィールの画像を作り直す
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_profile.py
+
       - name: 変更があればコミットしてプッシュする
         run: |
-          if git diff --quiet -- README.md; then
+          if [ -z "$(git status --porcelain -- README.md assets)" ]; then
             echo "変更なし"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "Zenn の記事一覧を更新"
-          git push
+          git add -A -- README.md assets
+          git commit -m "プロフィールの記事一覧と画像を更新"
+          git pull --rebase origin main
+          git push origin HEAD:main
