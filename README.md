@@ -82,11 +82,11 @@ const nobuhikoTaira = {
 ## Recent Articles on Zenn
 
 <!-- ZENN:START -->
+- [【個人開発 / しりとりアプリ】タイピングに慣れてきた子向けのゲーム性の拡張](https://zenn.dev/no215/articles/shiritori-app-dictionary-game)
 - [【個人開発 / しりとりアプリ】キーボードナビゲーション実装とIMEバグの修正](https://zenn.dev/no215/articles/shiritori-app-typing-guide-ime)
 - [【個人開発 / しりとりアプリ】サーバーの再構築と機能改修](https://zenn.dev/no215/articles/shiritori-app-free-hosting-guard)
 - [ターミナルで日本語の長文が「…」や「→」で切れるのを直す（rich の表と delta の git diff）](https://zenn.dev/no215/articles/terminal-long-text-truncated-rich-delta)
 - [Claude Code の起動時に依存パッケージの脆弱性を調べるハーネスを、既製品と比べたうえで自作した話](https://zenn.dev/no215/articles/claude-code-security-guardrail)
-- [1ターンだけ Sonnet に任せるスキルを作ったら、Opus のままより高くついていた話](https://zenn.dev/no215/articles/claude-code-one-turn-model-skill)
 <!-- ZENN:END -->
 
 [![Zenn Articles](https://badgen.org/img/zenn/no215/articles?style=flat)](https://zenn.dev/no215)
