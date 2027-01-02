@@ -1,7 +1,7 @@
 <!-- BUILD:TOP:START -->
 <a href="https://tairanobuhiko.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="平 伸彦 / Nobuhiko Taira — Web エンジニア。Rails と TypeScript で、身近な人の「困った」を解決する Web アプリを作っています。"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — 1,171 contributions in the last year / Top languages: TypeScript 45.9%, Ruby 27.7%, HTML 11.5%, CSS 8.0%, Python 6.9% / Commits in the last year 215, Pull requests in the last year 68, Public repos 49, Stars 1"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — 1,225 contributions in the last year / Top languages: TypeScript 48.1%, Ruby 26.4%, HTML 11.2%, CSS 7.8%, Python 6.5% / Commits in the last year 242, Pull requests in the last year 80, Public repos 49, Stars 1"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects"></picture>
 
